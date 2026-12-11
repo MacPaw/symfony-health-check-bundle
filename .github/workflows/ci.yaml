@@ -55,7 +55,7 @@ jobs:
                       symfony-versions: '^7.4'
                       doctrine-orm-versions: '^3.0'
                       doctrine-mongodb-odm-bundle-versions: ''
-                      mongodb-extension-version: '2.0.0'
+                      mongodb-extension-version: '2.4.0'
                       coverage: 'none'
                     - php: '8.4'
                       symfony-versions: '^7.4'
